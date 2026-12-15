@@ -1,0 +1,7 @@
+torch>=2.1
+numpy>=1.24
+matplotlib>=3.7
+jupyterlab>=4.0
+ipykernel>=6.25
+nbconvert>=7.0
+nbformat>=5.9
